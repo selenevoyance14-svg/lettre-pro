@@ -1,3 +1,4 @@
+import { practicalBlogArticles } from "./blog-demarches-2026";
 import { novemberBlogArticles } from "./blog-novembre-2026";
 import { newBlogArticles, blogUpdates } from "./blog-octobre-2026";
 import { toIsoDate } from "../lib/dates";
@@ -3198,4 +3199,4 @@ Cordialement,
     },
 ];
 
-export const blogArticles: BlogArticle[] = [...novemberBlogArticles, ...newBlogArticles, ...baseBlogArticles.map((article) => ({ ...article, publishedAt: toIsoDate(article.date), ...blogUpdates[article.slug] }))];
+export const blogArticles: BlogArticle[] = [...practicalBlogArticles, ...novemberBlogArticles, ...newBlogArticles, ...baseBlogArticles.map((article) => ({ ...article, publishedAt: toIsoDate(article.date), ...blogUpdates[article.slug] }))];

@@ -25,7 +25,7 @@ const steps = [
 
 export default function Home() {
     const featured = blogArticles.slice(0, 6);
-    const popularModels = ["lettre-motivation-emploi-saisonnier", "lettre-candidature-mobilite-interne", "email-reporter-entretien-embauche", "lettre-confirmer-reception-dossier"]
+    const popularModels = ["demande-devis-prestation", "refuser-devis-poliment", "demande-rendez-vous-service-administratif", "transmission-pieces-complementaires-dossier"]
         .map((slug) => letterTemplates.find((template) => template.slug === slug))
         .filter((template): template is (typeof letterTemplates)[number] => Boolean(template));
 
